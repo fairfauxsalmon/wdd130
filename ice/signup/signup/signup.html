@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Feed Sign Up</title>
+
+    <style>
+        * {
+            margin: 0;
+        }
+
+        body {
+            background: rgb(120, 96, 64);
+        }
+        div#formContainer{
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+            grid-template-rows: 2fr 1fr 1fr 1fr 1fr;
+            row-gap:none;
+            margin: auto;
+            margin-top: 50px;
+            width: 400px;
+            height:600px;
+            border-style:solid;
+            border-color: navy;
+            border-radius:20px;
+            border-width:10px;
+            text-align:center;
+        }
+        .daily{
+            grid-column:1/6;
+            grid-row:1/2;
+            color:white;
+            text-shadow:10px;
+            margin-top:75px;
+            text-align:center;
+            font-weight:bolder;
+        }
+        .scripture{
+            grid-column:1/6;
+            grid-row:1/2;
+            color:white;
+            text-shadow:3px;
+            text-align:center;
+            margin-bottom:30px;
+            font-weight:lighter;  
+        }
+        button#closeBtn{
+            grid-column:1/2;
+            grid-row:1/2;
+            height:20px;
+            width:30px;
+        }
+        h3{
+            grid-column: 1/3;
+            grid-row:1/2;
+            text-align: center;
+            margin:auto;
+            margin-top:10px;
+            margin-bottom:10px;
+        }
+        div#header{
+            grid-column: 1/6;
+            grid-row:1/2;
+            background-image:url("images/jesus_feeds_5000.jpeg");
+            background-repeat:no-repeat;
+            background-position:auto;
+            border-top-right-radius:10px;
+            border-top-left-radius:10px;
+            background-size:400px;
+        }
+        form#myForm{
+            margin:auto;
+            grid-row: 2/5;
+            grid-column:1/6;
+            background-color:white;
+            display:grid;
+            grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+            grid-template-columns: 1fr 1fr;
+            height:300px;
+            width:400px;
+            row-gap:10px;
+            padding-top: 10px;
+        }
+        .subscribe{
+            grid-row: 6/7;
+            grid-column: 1/3;
+
+        }
+        .acknowledge{
+            grid-row: 7/8;
+            grid-column: 1/3;
+        }
+        .submit{
+            grid-row: 8/9;
+            grid-column: 1/3;
+        }
+        input{
+            grid-column: 2/3;
+            margin: auto;
+        }
+        div.scriptures{
+            grid-row: 5/6;
+            grid-column:1/6;
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+            background-color:white;
+            column-gap:5px;
+            padding: 5px;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+        }
+        .bom{
+            grid-column: 3/4;
+            grid-row:1/3;
+            background-image:url(images/book_of_mormon.webp);
+            background-size:70px;
+            content:center;
+        }
+        .ot{
+            grid-column: 1/2;
+            grid-row: 1/3;
+            background-image:url(images/old_testament.webp);
+            background-size: 70px;
+        }
+        .nt{
+            grid-column:2/3;
+            grid-row:1/3;
+            background-image:url(images/new_testament.webp);
+            background-size:70px;
+        }
+        .pog{
+            grid-column:5/6;
+            grid-row:1/3;
+            background-image:url(images/pearl_of_great_price.webp);
+            background-size:70px;
+        }
+        .dnc{
+            grid-column:4/5;
+            grid-row:1/3;
+            background-image:url(images/doctrine_and_covenants.webp);
+            background-size:70px;
+        }
+    </style>
+
+
+
+
+</head>
+
+<body>
+    <div id="formContainer">
+        <div id="header">
+            <h1 class = daily>Daily Feed</h1>
+            <h1 class = scripture>Scripture a day</h2>
+        </div>
+        
+        <form id="myForm">
+            <h3>Sign Up for Daily Scripture Feed</h3>    
+            <button type="button" id="closeBtn">X</button>
+            <label for="username">User Name:</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label>Gender:</label>
+            <div>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female" required>
+                <label for="female">Female</label>
+            </div>
+
+            <section class = subscribe>
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter">Subscribe to newsletter</label>
+            </section>
+
+            <section class = acknowledge>
+                <input type="checkbox" id="conditions" name="conditions" required>
+                <label for="conditions">I acknowledge the terms and conditions</label>
+            </section>
+
+            <section class = submit>
+                <button type="submit">Submit</button>
+            </section>
+        </form>
+            <div class = scriptures>
+                <div class = bom></div>
+                <div class = ot></div>
+                <div class = nt></div>
+                <div class = pog></div>
+                <div class = dnc></div>
+            </div>
+    </div>
+
+    <div id="output"></div>
+
+    <script>
+        // Here is some Javascript to start looking forward to wdd131
+        document.getElementById("closeBtn").addEventListener("click", function () {
+            document.getElementById("formContainer").style.display = "none";
+         });
+        const form = document.getElementById('myForm');
+        const output = document.getElementById('output');
+
+        form.addEventListener('submit', function (event) {
+            event.preventDefault(); // Stop form from actually submitting
+
+            const formData = new FormData(form);
+            const entries = [];
+
+            for (const [key, value] of formData.entries()) {
+                if (key == "password") {
+                    entries.push(`<strong>${key}</strong>: ${value} (you should probably encrypt the password)`);
+                } else {
+                    entries.push(`<strong>${key}</strong>: ${value}`);
+                }
+            }
+
+            output.innerHTML = `
+            <br>  
+            <h3>Here is the data that would be sent to the server:</h3>
+            <ul>
+                ${entries.map(item => `<li>${item}</li>`).join('')}
+            </ul>
+            `;
+                });
+    </script>
+
+</body>
+
+</html>

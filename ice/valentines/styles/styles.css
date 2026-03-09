@@ -1,0 +1,32 @@
+
+ul {
+    color: #E88EA1;
+    text-align:center;
+}
+
+main  {
+    margin: auto;
+    text-align: center;
+    background-image: linear-gradient(to right, #ff0fff, #E88EA1);
+}
+
+img {
+    width: 500px;
+    height:300px;
+    
+}
+
+img:hover {
+    filter:invert(100%)
+}
+
+h1 {
+    color: #DA4974;
+    font-family: 'Brush Script MT';
+    text-align:center;
+    font-size: 36px;
+    background-color: #C09A85;
+    border-radius: 10px;
+    width: 600px;
+    margin: auto;
+}
