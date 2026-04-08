@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-image:repeating-linear-gradient(#005377,#06a77d );
+}
+main{
+    width: 1200px;
+    background-image: repeating-linear-gradient(#F1A208, #D5C67A);
+    margin: auto;
+    height:fit-content;
+    gap:5px;
+    padding-top: 20px;
+    text-align:center;
+}
+header{
+    background-color: #005377;
+    margin:none;
+}
+header{
+    width: auto;
+    height:auto;
+    text-align:center;
+    color: #D5C67A;
+
+}
+nav{
+    display:grid;
+    grid-template-rows:1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    height: 30px;
+    background-color: #F1A208;
+    text-align: center;
+    column-gap: 10px;
+}
+nav div{
+    background-color:#005377;
+    height: 25px;
+    margin-top:2.5px;
+    margin-left:10px;
+    margin-right: 10px;
+    color:#06A77D
+
+}
+
+nav div:hover{
+    background-color: #052F5F;
+    color:#F1A208;
+}
+footer{
+    background:#D5C67A;
+    color:#052F5F;
+    text-align: center;
+    margin:0%;
+    padding-top:10px;
+    padding-bottom:20px;
+    padding-left:20px;
+    padding-right:20px;
+}
+
+main section a:hover{
+    background-color:#005377;
+    color:#F1A208;
+    border-color:#052F5F;
+    border-style:groove;
+}
+main section ul li a:hover{
+    background-color:#005377;
+    color:#F1A208;
+    border-color:#052F5F;
+    border-style:groove;
+}
+
+div p{
+    grid-row:5/6;
+    grid-column:1/3;
+}
+
+.iceimage{
+    background-image:url(../images/iceimg.jpg);
+    background-size:contain;
+}
+.porimage{
+    background-image:url(../images/portal.jpg);
+    background-size:contain;
+}
+.wwrimage{
+    background-image:url(../images/wwrimg.jpg);
+    background-size:300px;
+    background-repeat:no-repeat;
+}
+.pyimage{
+    background-image:url(../images/pyimg.jpg);
+    
+}
+
+section{
+    height:25vh;
+    align-content:center;
+    border:#06A77D;
+    border-width:10px;
+    background:linear-gradient(#052F5F, #06A77D)
+}
+a div:hover{
+    background-color:#005377;
+    color:#F1A208;
+    border-color:#052F5F;
+    border-style:groove;
+}
+section div{
+    background-color:#D5C67A;
+    color:#06A77D;
+    border-radius: 10px;
+    width:auto;
+}
+section a{
+    background:#F1A208;
+    border-radius: 10px;
+}
+h2{
+    color:#F1A208;
+}
+p{
+    color:#D5C67A;
+    padding:20px;
+}
